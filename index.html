@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Food Scanner</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1>🍽️ Food Adulteration Scanner</h1>
+
+<div class="controls">
+  <select id="foodType">
+    <option>Milk</option>
+    <option>Honey</option>
+    <option>Oil</option>
+    <option>Turmeric</option>
+  </select>
+
+  <button onclick="scanSample()">Scan</button>
+  <button onclick="downloadCSV()">Download Report</button>
+</div>
+
+<div class="card">
+  <canvas id="chart"></canvas>
+</div>
+
+<div class="card" id="result">
+  <h2>Result</h2>
+  <p>Status: --</p>
+  <p>Confidence: --</p>
+
+  <div class="meter">
+    <div id="confidenceBar"></div>
+  </div>
+</div>
+
+<div class="card">
+  <h2>Scan History</h2>
+  <table id="historyTable">
+    <tr>
+      <th>Food</th>
+      <th>Status</th>
+      <th>Confidence</th>
+    </tr>
+  </table>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
